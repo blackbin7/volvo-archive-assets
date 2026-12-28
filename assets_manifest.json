@@ -16,14 +16,14 @@
     640,
     400
   ],
-  "background": "#F2F3F5",
+  "background": "transparent",
   "quality": 84,
   "method": 6,
   "targetBytes": [
     15000,
     35000
   ],
-  "totalBytes": 3410812,
+  "totalBytes": 5219806,
   "outOfTargetSize": [
     "460-gen1",
     "940-960-sedan-gen1",
@@ -48,11 +48,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19206,
+      "bytes": 33512,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv650-gen1": {
       "source": "assets/unified_raw/pv650-gen1.jpg",
@@ -64,11 +65,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20656,
+      "bytes": 32532,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv650-gen1-fl1933": {
       "source": "assets/unified_raw/pv650-gen1-fl1933.png",
@@ -80,11 +82,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 26400,
+      "bytes": 32950,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv650-gen1-fl1935": {
       "source": "assets/unified_raw/pv650-gen1-fl1935.jpg",
@@ -96,11 +99,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19612,
+      "bytes": 28466,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tr670-gen1": {
       "source": "assets/unified_raw/tr670-gen1.png",
@@ -112,11 +116,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24588,
+      "bytes": 31612,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tr700-gen1": {
       "source": "assets/unified_raw/tr700-gen1.png",
@@ -128,11 +133,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24544,
+      "bytes": 32550,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv36-gen1": {
       "source": "assets/unified_raw/pv36-gen1.jpg",
@@ -144,11 +150,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18438,
+      "bytes": 28138,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv51-gen1": {
       "source": "assets/unified_raw/pv51-gen1.jpg",
@@ -160,11 +167,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15494,
+      "bytes": 25438,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv51-gen1-fl1938": {
       "source": "assets/unified_raw/pv51-gen1-fl1938.png",
@@ -176,11 +184,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17310,
+      "bytes": 32516,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv800-gen1": {
       "source": "assets/unified_raw/pv800-gen1.png",
@@ -192,11 +201,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 25762,
+      "bytes": 33258,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv800-gen1-fl1950": {
       "source": "assets/unified_raw/pv800-gen1-fl1950.jpg",
@@ -208,11 +218,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 22730,
+      "bytes": 30504,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv444-gen1": {
       "source": "assets/unified_raw/pv444-gen1.jpg",
@@ -224,11 +235,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16098,
+      "bytes": 25912,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv444-gen1-fl1958": {
       "source": "assets/unified_raw/pv444-gen1-fl1958.jpg",
@@ -240,11 +252,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18602,
+      "bytes": 28880,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pv60-gen1": {
       "source": "assets/unified_raw/pv60-gen1.jpg",
@@ -256,11 +269,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18536,
+      "bytes": 28040,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "amazon-gen1": {
       "source": "assets/unified_raw/amazon-gen1.jpg",
@@ -272,11 +286,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19806,
+      "bytes": 29130,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "140-sedan-gen1": {
       "source": "assets/unified_raw/140-sedan-gen1.jpg",
@@ -288,11 +303,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16946,
+      "bytes": 26738,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "140-sedan-gen1-fl1973": {
       "source": "assets/unified_raw/140-sedan-gen1-fl1973.jpg",
@@ -304,11 +320,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17656,
+      "bytes": 26956,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "164-gen1": {
       "source": "assets/unified_raw/164-gen1.jpg",
@@ -320,11 +337,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23194,
+      "bytes": 31826,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "164-gen1-fl1973": {
       "source": "assets/unified_raw/164-gen1-fl1973.jpg",
@@ -336,11 +354,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19702,
+      "bytes": 28564,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-sedan-gen1": {
       "source": "assets/unified_raw/240-260-sedan-gen1.png",
@@ -352,11 +371,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20692,
+      "bytes": 29274,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-sedan-gen1-fl1981": {
       "source": "assets/unified_raw/240-260-sedan-gen1-fl1981.png",
@@ -368,11 +388,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18784,
+      "bytes": 27684,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-sedan-gen1-fl1986": {
       "source": "assets/unified_raw/240-260-sedan-gen1-fl1986.jpg",
@@ -384,11 +405,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18442,
+      "bytes": 25380,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "66-sedan-gen1": {
       "source": "assets/unified_raw/66-sedan-gen1.jpg",
@@ -400,11 +422,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19524,
+      "bytes": 28522,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "740-760-sedan-gen1": {
       "source": "assets/unified_raw/740-760-sedan-gen1.png",
@@ -416,11 +439,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23264,
+      "bytes": 31756,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "740-760-sedan-gen1-fl1987": {
       "source": "assets/unified_raw/740-760-sedan-gen1-fl1987.jpg",
@@ -432,11 +456,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 22986,
+      "bytes": 30148,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "340-360-sedan-gen1": {
       "source": "assets/unified_raw/340-360-sedan-gen1.png",
@@ -448,11 +473,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20754,
+      "bytes": 29306,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "340-360-sedan-gen1-fl1985": {
       "source": "assets/unified_raw/340-360-sedan-gen1-fl1985.jpg",
@@ -464,11 +490,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15788,
+      "bytes": 25798,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "460-gen1": {
       "source": "assets/unified_raw/460-gen1.png",
@@ -480,11 +507,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14430,
+      "bytes": 26620,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "460-gen1-fl1994": {
       "source": "assets/unified_raw/460-gen1-fl1994.png",
@@ -496,11 +524,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16250,
+      "bytes": 29278,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "940-960-sedan-gen1": {
       "source": "assets/unified_raw/940-960-sedan-gen1.jpg",
@@ -512,11 +541,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 13756,
+      "bytes": 25410,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "940-960-sedan-gen1-fl1994": {
       "source": "assets/unified_raw/940-960-sedan-gen1-fl1994.jpg",
@@ -528,11 +558,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17872,
+      "bytes": 25174,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "850-sedan-gen1": {
       "source": "assets/unified_raw/850-sedan-gen1.jpg",
@@ -544,11 +575,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15478,
+      "bytes": 23492,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "850-sedan-gen1-fl1994": {
       "source": "assets/unified_raw/850-sedan-gen1-fl1994.jpg",
@@ -560,11 +592,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17536,
+      "bytes": 25836,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s40-gen1": {
       "source": "assets/unified_raw/s40-gen1.png",
@@ -576,11 +609,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17592,
+      "bytes": 29558,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s40-gen1-fl2000": {
       "source": "assets/unified_raw/s40-gen1-fl2000.png",
@@ -592,11 +626,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17688,
+      "bytes": 29252,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s40-gen2": {
       "source": "assets/unified_raw/s40-gen2.jpg",
@@ -608,11 +643,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17588,
+      "bytes": 26340,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s40-gen2-fl2007": {
       "source": "assets/unified_raw/s40-gen2-fl2007.jpg",
@@ -624,11 +660,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16138,
+      "bytes": 24852,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s70-gen1": {
       "source": "assets/unified_raw/s70-gen1.jpg",
@@ -640,11 +677,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15910,
+      "bytes": 24324,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s90-gen1": {
       "source": "assets/unified_raw/s90-gen1.jpg",
@@ -656,11 +694,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20206,
+      "bytes": 26712,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s90-gen2": {
       "source": "assets/unified_raw/s90-gen2.jpg",
@@ -672,11 +711,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18186,
+      "bytes": 25076,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s90-gen2-fl2020": {
       "source": "assets/unified_raw/s90-gen2-fl2020.jpg",
@@ -688,11 +728,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18442,
+      "bytes": 27134,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s90-gen2-fl2025": {
       "source": "assets/unified_raw/s90-gen2-fl2025.jpg",
@@ -704,11 +745,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16958,
+      "bytes": 27176,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s80-gen1": {
       "source": "assets/unified_raw/s80-gen1.png",
@@ -720,11 +762,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17764,
+      "bytes": 27330,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s80-gen1-fl2003": {
       "source": "assets/unified_raw/s80-gen1-fl2003.png",
@@ -736,11 +779,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18678,
+      "bytes": 28144,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s80-gen2": {
       "source": "assets/unified_raw/s80-gen2.jpg",
@@ -752,11 +796,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18606,
+      "bytes": 27056,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s80-gen2-fl2013": {
       "source": "assets/unified_raw/s80-gen2-fl2013.jpg",
@@ -768,11 +813,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20530,
+      "bytes": 27694,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-gen1": {
       "source": "assets/unified_raw/s60-gen1.jpg",
@@ -784,11 +830,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18060,
+      "bytes": 27042,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-gen1-fl2004": {
       "source": "assets/unified_raw/s60-gen1-fl2004.jpg",
@@ -800,11 +847,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19902,
+      "bytes": 26944,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-gen2": {
       "source": "assets/unified_raw/s60-gen2.jpg",
@@ -816,11 +864,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24210,
+      "bytes": 31386,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-gen2-fl2013": {
       "source": "assets/unified_raw/s60-gen2-fl2013.jpg",
@@ -832,11 +881,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16614,
+      "bytes": 25414,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-gen3": {
       "source": "assets/unified_raw/s60-gen3.jpg",
@@ -848,11 +898,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19390,
+      "bytes": 26882,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "es90-gen1": {
       "source": "assets/unified_raw/es90-gen1.jpg",
@@ -864,11 +915,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 13102,
+      "bytes": 23126,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "duett-gen1": {
       "source": "assets/unified_raw/duett-gen1.jpg",
@@ -880,11 +932,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24186,
+      "bytes": 31596,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "duett-gen1-fl1960": {
       "source": "assets/unified_raw/duett-gen1-fl1960.png",
@@ -896,11 +949,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19652,
+      "bytes": 33630,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "amazon-estate-gen1": {
       "source": "assets/unified_raw/amazon-estate-gen1.png",
@@ -912,11 +966,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24722,
+      "bytes": 31790,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "145-estate-gen1": {
       "source": "assets/unified_raw/145-estate-gen1.png",
@@ -928,11 +983,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 26940,
+      "bytes": 34914,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "145-estate-gen1-fl1973": {
       "source": "assets/unified_raw/145-estate-gen1-fl1973.png",
@@ -944,11 +1000,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23506,
+      "bytes": 31134,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-estate-gen1": {
       "source": "assets/unified_raw/240-260-estate-gen1.png",
@@ -960,11 +1017,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17956,
+      "bytes": 27050,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-estate-gen1-fl1981": {
       "source": "assets/unified_raw/240-260-estate-gen1-fl1981.jpg",
@@ -976,11 +1034,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17892,
+      "bytes": 26420,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "240-260-estate-gen1-fl1986": {
       "source": "assets/unified_raw/240-260-estate-gen1-fl1986.png",
@@ -992,11 +1051,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18108,
+      "bytes": 27196,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "66-estate-gen1": {
       "source": "assets/unified_raw/66-estate-gen1.jpg",
@@ -1008,11 +1068,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20028,
+      "bytes": 27954,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "740-760-estate-gen1": {
       "source": "assets/unified_raw/740-760-estate-gen1.jpg",
@@ -1024,11 +1085,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16290,
+      "bytes": 26660,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "740-760-estate-gen1-fl1987": {
       "source": "assets/unified_raw/740-760-estate-gen1-fl1987.png",
@@ -1040,11 +1102,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20268,
+      "bytes": 29442,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "940-960-estate-gen1": {
       "source": "assets/unified_raw/940-960-estate-gen1.png",
@@ -1056,11 +1119,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19194,
+      "bytes": 27972,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "940-960-estate-gen1-fl1994": {
       "source": "assets/unified_raw/940-960-estate-gen1-fl1994.jpg",
@@ -1072,11 +1136,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19524,
+      "bytes": 26122,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "850-estate-gen1": {
       "source": "assets/unified_raw/850-estate-gen1.png",
@@ -1088,11 +1153,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18102,
+      "bytes": 28040,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "850-estate-gen1-fl1994": {
       "source": "assets/unified_raw/850-estate-gen1-fl1994.jpg",
@@ -1104,11 +1170,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18004,
+      "bytes": 24594,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-estate-gen1": {
       "source": "assets/unified_raw/v40-estate-gen1.png",
@@ -1120,11 +1187,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18318,
+      "bytes": 27816,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-estate-gen1-fl2000": {
       "source": "assets/unified_raw/v40-estate-gen1-fl2000.png",
@@ -1136,11 +1204,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19294,
+      "bytes": 29616,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v70-gen1": {
       "source": "assets/unified_raw/v70-gen1.png",
@@ -1152,11 +1221,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16108,
+      "bytes": 27660,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v70-gen2": {
       "source": "assets/unified_raw/v70-gen2.jpg",
@@ -1168,11 +1238,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18030,
+      "bytes": 25956,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v70-gen2-fl2004": {
       "source": "assets/unified_raw/v70-gen2-fl2004.png",
@@ -1184,11 +1255,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21696,
+      "bytes": 32560,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v70-gen3": {
       "source": "assets/unified_raw/v70-gen3.jpg",
@@ -1200,11 +1272,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18120,
+      "bytes": 27878,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v70-gen3-fl2013": {
       "source": "assets/unified_raw/v70-gen3-fl2013.jpg",
@@ -1216,11 +1289,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18674,
+      "bytes": 26892,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v90-gen1": {
       "source": "assets/unified_raw/v90-gen1.jpg",
@@ -1232,11 +1306,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17460,
+      "bytes": 25276,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v90-gen2": {
       "source": "assets/unified_raw/v90-gen2.jpg",
@@ -1248,11 +1323,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17260,
+      "bytes": 27622,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v90-gen2-fl2020": {
       "source": "assets/unified_raw/v90-gen2-fl2020.jpg",
@@ -1264,11 +1340,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19684,
+      "bytes": 28030,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v50-gen1": {
       "source": "assets/unified_raw/v50-gen1.jpg",
@@ -1280,11 +1357,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17320,
+      "bytes": 26532,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v50-gen1-fl2007": {
       "source": "assets/unified_raw/v50-gen1-fl2007.jpg",
@@ -1296,11 +1374,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19210,
+      "bytes": 26726,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v60-gen1": {
       "source": "assets/unified_raw/v60-gen1.jpg",
@@ -1312,11 +1391,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16462,
+      "bytes": 25048,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v60-gen1-fl2013": {
       "source": "assets/unified_raw/v60-gen1-fl2013.jpg",
@@ -1328,11 +1408,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20644,
+      "bytes": 31520,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v60-gen2": {
       "source": "assets/unified_raw/v60-gen2.jpg",
@@ -1344,11 +1425,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18722,
+      "bytes": 26926,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tpv-gen1": {
       "source": "assets/unified_raw/tpv-gen1.png",
@@ -1360,11 +1442,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19392,
+      "bytes": 30436,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tp21-gen1": {
       "source": "assets/unified_raw/tp21-gen1.jpg",
@@ -1376,11 +1459,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19430,
+      "bytes": 31104,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "l3314-gen1": {
       "source": "assets/unified_raw/l3314-gen1.png",
@@ -1392,11 +1476,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24220,
+      "bytes": 30964,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c303-gen1": {
       "source": "assets/unified_raw/c303-gen1.png",
@@ -1408,11 +1493,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16828,
+      "bytes": 29450,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c202-gen1": {
       "source": "assets/unified_raw/c202-gen1.jpg",
@@ -1424,11 +1510,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23872,
+      "bytes": 33044,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc90-gen1": {
       "source": "assets/unified_raw/xc90-gen1.png",
@@ -1440,11 +1527,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17758,
+      "bytes": 31656,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc90-gen1-fl2006": {
       "source": "assets/unified_raw/xc90-gen1-fl2006.png",
@@ -1456,11 +1544,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19392,
+      "bytes": 34214,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc90-gen2": {
       "source": "assets/unified_raw/xc90-gen2.jpg",
@@ -1472,11 +1561,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18600,
+      "bytes": 29928,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc90-gen2-fl2019": {
       "source": "assets/unified_raw/xc90-gen2-fl2019.jpg",
@@ -1488,11 +1578,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19524,
+      "bytes": 30694,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc90-gen2-fl2025": {
       "source": "assets/unified_raw/xc90-gen2-fl2025.png",
@@ -1504,11 +1595,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20656,
+      "bytes": 36460,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen1": {
       "source": "assets/unified_raw/xc60-gen1.jpg",
@@ -1520,11 +1612,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21178,
+      "bytes": 30570,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen1-fl2013": {
       "source": "assets/unified_raw/xc60-gen1-fl2013.jpg",
@@ -1536,11 +1629,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20252,
+      "bytes": 30508,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen2": {
       "source": "assets/unified_raw/xc60-gen2.jpg",
@@ -1552,11 +1646,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21248,
+      "bytes": 30026,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen2-fl2021": {
       "source": "assets/unified_raw/xc60-gen2-fl2021.jpg",
@@ -1568,11 +1663,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21982,
+      "bytes": 30518,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen2-fl2025": {
       "source": "assets/unified_raw/xc60-gen2-fl2025.jpg",
@@ -1584,11 +1680,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21408,
+      "bytes": 31692,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-gen2-fl2026": {
       "source": "assets/unified_raw/xc60-gen2-fl2026.jpg",
@@ -1600,11 +1697,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18794,
+      "bytes": 26502,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc40-gen1": {
       "source": "assets/unified_raw/xc40-gen1.png",
@@ -1616,11 +1714,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17798,
+      "bytes": 30362,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc40-gen1-fl2022": {
       "source": "assets/unified_raw/xc40-gen1-fl2022.jpg",
@@ -1632,11 +1731,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18270,
+      "bytes": 27980,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc40-gen1-fl2026": {
       "source": "assets/unified_raw/xc40-gen1-fl2026.png",
@@ -1648,11 +1748,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21240,
+      "bytes": 31206,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c40-gen1": {
       "source": "assets/unified_raw/c40-gen1.png",
@@ -1664,11 +1765,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15092,
+      "bytes": 30866,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c40-gen1-fl2026": {
       "source": "assets/unified_raw/c40-gen1-fl2026.png",
@@ -1680,11 +1782,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18572,
+      "bytes": 31172,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ex30-gen1": {
       "source": "assets/unified_raw/ex30-gen1.jpg",
@@ -1696,11 +1799,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16868,
+      "bytes": 25796,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ex90-gen1": {
       "source": "assets/unified_raw/ex90-gen1.png",
@@ -1712,11 +1816,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18300,
+      "bytes": 31746,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc70-suv-gen1": {
       "source": "assets/unified_raw/xc70-suv-gen1.jpg",
@@ -1728,11 +1833,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15888,
+      "bytes": 24598,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ex60-gen1": {
       "source": "assets/unified_raw/ex60-gen1.jpg",
@@ -1744,11 +1850,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15358,
+      "bytes": 26432,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "p1900-gen1": {
       "source": "assets/unified_raw/p1900-gen1.jpg",
@@ -1760,11 +1867,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15800,
+      "bytes": 24858,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "p1800-gen1": {
       "source": "assets/unified_raw/p1800-gen1.jpg",
@@ -1776,11 +1884,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20458,
+      "bytes": 29300,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "p1800-fl1969": {
       "source": "assets/unified_raw/p1800-fl1969.png",
@@ -1792,11 +1901,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20936,
+      "bytes": 30576,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "1800es-gen1": {
       "source": "assets/unified_raw/1800es-gen1.jpg",
@@ -1808,11 +1918,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16854,
+      "bytes": 25344,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "262c-gen1": {
       "source": "assets/unified_raw/262c-gen1.png",
@@ -1824,11 +1935,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15002,
+      "bytes": 26812,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "780-gen1": {
       "source": "assets/unified_raw/780-gen1.png",
@@ -1840,11 +1952,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20512,
+      "bytes": 28470,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "480-gen1": {
       "source": "assets/unified_raw/480-gen1.png",
@@ -1856,11 +1969,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15942,
+      "bytes": 26388,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c70-gen1": {
       "source": "assets/unified_raw/c70-gen1.png",
@@ -1872,11 +1986,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21680,
+      "bytes": 33158,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c70-gen2": {
       "source": "assets/unified_raw/c70-gen2.png",
@@ -1888,11 +2003,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14702,
+      "bytes": 28340,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c70-gen2-fl2009": {
       "source": "assets/unified_raw/c70-gen2-fl2009.png",
@@ -1904,11 +2020,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 22154,
+      "bytes": 30372,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c30-gen1": {
       "source": "assets/unified_raw/c30-gen1.png",
@@ -1920,11 +2037,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18732,
+      "bytes": 29752,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c30-gen1-fl2009": {
       "source": "assets/unified_raw/c30-gen1-fl2009.png",
@@ -1936,11 +2054,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17706,
+      "bytes": 34730,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc70-gen1": {
       "source": "assets/unified_raw/xc70-gen1.png",
@@ -1952,11 +2071,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21332,
+      "bytes": 32862,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc70-gen2": {
       "source": "assets/unified_raw/xc70-gen2.png",
@@ -1968,11 +2088,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15276,
+      "bytes": 28470,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc70-gen3": {
       "source": "assets/unified_raw/xc70-gen3.png",
@@ -1984,11 +2105,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18026,
+      "bytes": 32794,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc70-gen3-fl2013": {
       "source": "assets/unified_raw/xc70-gen3-fl2013.png",
@@ -2000,11 +2122,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19592,
+      "bytes": 30166,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-cc-gen1": {
       "source": "assets/unified_raw/v40-cc-gen1.png",
@@ -2016,11 +2139,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23616,
+      "bytes": 36758,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-cc-gen1-fl2016": {
       "source": "assets/unified_raw/v40-cc-gen1-fl2016.png",
@@ -2032,11 +2156,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24808,
+      "bytes": 34928,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v60-cc-gen1": {
       "source": "assets/unified_raw/v60-cc-gen1.png",
@@ -2048,11 +2173,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21534,
+      "bytes": 33992,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v60-cc-gen2": {
       "source": "assets/unified_raw/v60-cc-gen2.png",
@@ -2064,11 +2190,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18526,
+      "bytes": 31818,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-cc-gen1": {
       "source": "assets/unified_raw/s60-cc-gen1.png",
@@ -2080,11 +2207,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23822,
+      "bytes": 33608,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v90-cc-gen1": {
       "source": "assets/unified_raw/v90-cc-gen1.png",
@@ -2096,11 +2224,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19534,
+      "bytes": 31174,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v90-cc-gen1-fl2020": {
       "source": "assets/unified_raw/v90-cc-gen1-fl2020.png",
@@ -2112,11 +2241,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21632,
+      "bytes": 30924,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ex30-cc-gen1": {
       "source": "assets/unified_raw/ex30-cc-gen1.png",
@@ -2128,11 +2258,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21912,
+      "bytes": 31584,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ex60-cc-gen1": {
       "source": "assets/unified_raw/ex60-cc-gen1.png",
@@ -2144,11 +2275,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17116,
+      "bytes": 30270,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "343-345-gen1": {
       "source": "assets/unified_raw/343-345-gen1.png",
@@ -2160,11 +2292,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21444,
+      "bytes": 31830,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "340-360-fl1982": {
       "source": "assets/unified_raw/340-360-fl1982.png",
@@ -2176,11 +2309,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18202,
+      "bytes": 27748,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "340-360-fl1985": {
       "source": "assets/unified_raw/340-360-fl1985.png",
@@ -2192,11 +2326,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19664,
+      "bytes": 31960,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "440-gen1": {
       "source": "assets/unified_raw/440-gen1.png",
@@ -2208,11 +2343,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24092,
+      "bytes": 31892,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "440-gen1-fl1994": {
       "source": "assets/unified_raw/440-gen1-fl1994.png",
@@ -2224,11 +2360,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19814,
+      "bytes": 32804,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-hatch-gen1": {
       "source": "assets/unified_raw/v40-hatch-gen1.png",
@@ -2240,11 +2377,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 22512,
+      "bytes": 37158,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "v40-hatch-gen1-fl2016": {
       "source": "assets/unified_raw/v40-hatch-gen1-fl2016.png",
@@ -2256,11 +2394,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16238,
+      "bytes": 27052,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "em90-gen1": {
       "source": "assets/unified_raw/em90-gen1.png",
@@ -2272,11 +2411,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20340,
+      "bytes": 32596,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "venus-bilo-1933": {
       "source": "assets/unified_raw/venus-bilo-1933.png",
@@ -2288,11 +2428,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15560,
+      "bytes": 25084,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "philip-1952": {
       "source": "assets/unified_raw/philip-1952.png",
@@ -2304,11 +2445,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 22072,
+      "bytes": 30770,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "elisabeth-i-1953": {
       "source": "assets/unified_raw/elisabeth-i-1953.png",
@@ -2320,11 +2462,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16380,
+      "bytes": 28216,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "1800es-rocket-1968": {
       "source": "assets/unified_raw/1800es-rocket-1968.png",
@@ -2336,11 +2479,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16362,
+      "bytes": 24926,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "gtz-2000-1969": {
       "source": "assets/unified_raw/gtz-2000-1969.png",
@@ -2352,11 +2496,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15724,
+      "bytes": 26242,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "gtz-3000-1970": {
       "source": "assets/unified_raw/gtz-3000-1970.png",
@@ -2368,11 +2513,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14296,
+      "bytes": 25538,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "1800-esc-viking-1971": {
       "source": "assets/unified_raw/1800-esc-viking-1971.png",
@@ -2384,11 +2530,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16962,
+      "bytes": 26164,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "vesc-1972": {
       "source": "assets/unified_raw/vesc-1972.png",
@@ -2400,11 +2547,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 23226,
+      "bytes": 31156,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ec-electric-1976": {
       "source": "assets/unified_raw/ec-electric-1976.png",
@@ -2416,11 +2564,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20750,
+      "bytes": 26130,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "experimental-taxi-1977": {
       "source": "assets/unified_raw/experimental-taxi-1977.png",
@@ -2432,11 +2581,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21370,
+      "bytes": 33608,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "vscc-1978": {
       "source": "assets/unified_raw/vscc-1978.png",
@@ -2448,11 +2598,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14604,
+      "bytes": 25196,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tundra-1979": {
       "source": "assets/unified_raw/tundra-1979.png",
@@ -2464,11 +2615,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19890,
+      "bytes": 28950,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "vcc-concept-1980": {
       "source": "assets/unified_raw/vcc-concept-1980.png",
@@ -2480,11 +2632,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 13774,
+      "bytes": 24108,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "lcp2000-1983": {
       "source": "assets/unified_raw/lcp2000-1983.png",
@@ -2496,11 +2649,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20630,
+      "bytes": 28684,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ecc-1992": {
       "source": "assets/unified_raw/ecc-1992.png",
@@ -2512,11 +2666,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14214,
+      "bytes": 26116,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pcc-2000": {
       "source": "assets/unified_raw/pcc-2000.png",
@@ -2528,11 +2683,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15704,
+      "bytes": 27894,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "pcc-pcc2-2001": {
       "source": "assets/unified_raw/pcc-pcc2-2001.png",
@@ -2544,11 +2700,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17388,
+      "bytes": 30558,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "scc-2001": {
       "source": "assets/unified_raw/scc-2001.png",
@@ -2560,11 +2717,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21472,
+      "bytes": 35188,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "acc-2001": {
       "source": "assets/unified_raw/acc-2001.png",
@@ -2576,11 +2734,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19104,
+      "bytes": 34822,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "acc-acc2-2002": {
       "source": "assets/unified_raw/acc-acc2-2002.png",
@@ -2592,11 +2751,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15858,
+      "bytes": 30922,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "vcc-versatility-2003": {
       "source": "assets/unified_raw/vcc-versatility-2003.png",
@@ -2608,11 +2768,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19700,
+      "bytes": 27040,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "ycc-2004": {
       "source": "assets/unified_raw/ycc-2004.png",
@@ -2624,11 +2785,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16630,
+      "bytes": 25502,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "tandem-2004": {
       "source": "assets/unified_raw/tandem-2004.png",
@@ -2640,11 +2802,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16154,
+      "bytes": 24964,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "3cc-2005": {
       "source": "assets/unified_raw/3cc-2005.png",
@@ -2656,11 +2819,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15876,
+      "bytes": 24302,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "t6-roadster-2005": {
       "source": "assets/unified_raw/t6-roadster-2005.png",
@@ -2672,11 +2836,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19878,
+      "bytes": 32392,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "c30-concept-2006": {
       "source": "assets/unified_raw/c30-concept-2006.png",
@@ -2688,11 +2853,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 18752,
+      "bytes": 27576,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "xc60-concept-2007": {
       "source": "assets/unified_raw/xc60-concept-2007.png",
@@ -2704,11 +2870,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 24240,
+      "bytes": 34004,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "recharge-concept-2007": {
       "source": "assets/unified_raw/recharge-concept-2007.png",
@@ -2720,11 +2887,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 13560,
+      "bytes": 24968,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "s60-concept-2009": {
       "source": "assets/unified_raw/s60-concept-2009.png",
@@ -2736,11 +2904,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20272,
+      "bytes": 31280,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "air-motion-2010": {
       "source": "assets/unified_raw/air-motion-2010.png",
@@ -2752,11 +2921,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15888,
+      "bytes": 26860,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-universe-2011": {
       "source": "assets/unified_raw/concept-universe-2011.png",
@@ -2768,11 +2938,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17090,
+      "bytes": 27416,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-you-2011": {
       "source": "assets/unified_raw/concept-you-2011.png",
@@ -2784,11 +2955,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 16646,
+      "bytes": 28258,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-coupe-2013": {
       "source": "assets/unified_raw/concept-coupe-2013.png",
@@ -2800,11 +2972,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20374,
+      "bytes": 29290,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-xc-coupe-2014": {
       "source": "assets/unified_raw/concept-xc-coupe-2014.png",
@@ -2816,11 +2989,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 21132,
+      "bytes": 32512,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-estate-2014": {
       "source": "assets/unified_raw/concept-estate-2014.png",
@@ -2832,11 +3006,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 20282,
+      "bytes": 30962,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-26-2015": {
       "source": "assets/unified_raw/concept-26-2015.png",
@@ -2848,11 +3023,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 19442,
+      "bytes": 27072,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-40-1-2016": {
       "source": "assets/unified_raw/concept-40-1-2016.png",
@@ -2864,11 +3040,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17258,
+      "bytes": 28018,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-40-2-2016": {
       "source": "assets/unified_raw/concept-40-2-2016.png",
@@ -2880,11 +3057,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 13016,
+      "bytes": 25168,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-360c-2018": {
       "source": "assets/unified_raw/concept-360c-2018.png",
@@ -2896,11 +3074,12 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 14878,
+      "bytes": 24600,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": false
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     },
     "concept-recharge-2021": {
       "source": "assets/unified_raw/concept-recharge-2021.png",
@@ -2912,12 +3091,13 @@
       ],
       "width": 640,
       "height": 400,
-      "bytes": 15200,
+      "bytes": 25724,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-fit",
-      "withinTargetSize": true
+      "framingMode": "cutout-aligned-transparent",
+      "withinTargetSize": true,
+      "background": "transparent"
     }
   },
-  "notice": "Studio crops retain a 3% subject guard or extend the existing edge tones. Only transparent cutouts use solid padding. Temporary references are full-bleed photographs."
+  "notice": "All 180/180 front-45 studio renders have backgrounds cleanly removed (transparent RGBA WebP 640x400), normalized scale, uniform tire baseline, and delicate grounded contact shadow."
 }
