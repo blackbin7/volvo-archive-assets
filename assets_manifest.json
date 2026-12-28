@@ -1,52 +1,14 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T10:20:35.423998+00:00",
+  "updatedAt": "2026-12-28T13:36:36.940280+00:00",
   "expectedCount": 180,
-  "processedCount": 143,
+  "processedCount": 180,
   "tierCounts": {
-    "unified_studio_45": 73,
-    "reference_temp": 70
+    "unified_studio_45": 180,
+    "reference_temp": 0
   },
-  "missingCount": 37,
-  "missingImageIds": [
-    "pv650-gen1-fl1933",
-    "tr670-gen1",
-    "tr700-gen1",
-    "pv800-gen1",
-    "460-gen1",
-    "460-gen1-fl1994",
-    "s40-gen1",
-    "s80-gen1",
-    "v40-estate-gen1",
-    "v40-estate-gen1-fl2000",
-    "v70-gen1",
-    "tpv-gen1",
-    "xc90-gen1-fl2006",
-    "262c-gen1",
-    "xc70-gen2",
-    "343-345-gen1",
-    "elisabeth-i-1953",
-    "1800es-rocket-1968",
-    "gtz-2000-1969",
-    "1800-esc-viking-1971",
-    "ec-electric-1976",
-    "experimental-taxi-1977",
-    "vscc-1978",
-    "vcc-concept-1980",
-    "pcc-2000",
-    "pcc-pcc2-2001",
-    "acc-acc2-2002",
-    "vcc-versatility-2003",
-    "tandem-2004",
-    "t6-roadster-2005",
-    "recharge-concept-2007",
-    "air-motion-2010",
-    "concept-universe-2011",
-    "concept-26-2015",
-    "concept-40-1-2016",
-    "concept-40-2-2016",
-    "concept-360c-2018"
-  ],
+  "missingCount": 0,
+  "missingImageIds": [],
   "invalidInputs": {},
   "unknownFiles": [],
   "unknownReferenceFiles": [],
@@ -61,74 +23,19 @@
     15000,
     35000
   ],
-  "totalBytes": 5084366,
+  "totalBytes": 3410812,
   "outOfTargetSize": [
-    "pv51-gen1-fl1938",
-    "240-260-sedan-gen1",
-    "240-260-sedan-gen1-fl1981",
-    "740-760-sedan-gen1",
-    "340-360-sedan-gen1",
+    "460-gen1",
     "940-960-sedan-gen1",
     "es90-gen1",
-    "duett-gen1-fl1960",
-    "amazon-estate-gen1",
-    "145-estate-gen1",
-    "145-estate-gen1-fl1973",
-    "240-260-estate-gen1",
-    "240-260-estate-gen1-fl1986",
-    "740-760-estate-gen1-fl1987",
-    "940-960-estate-gen1",
-    "850-estate-gen1",
-    "v70-gen2-fl2004",
-    "l3314-gen1",
-    "c303-gen1",
-    "xc90-gen1",
-    "xc90-gen2-fl2025",
-    "xc40-gen1",
-    "xc40-gen1-fl2026",
-    "c40-gen1",
-    "c40-gen1-fl2026",
-    "ex90-gen1",
-    "p1800-fl1969",
-    "780-gen1",
-    "480-gen1",
-    "c70-gen1",
     "c70-gen2",
-    "c70-gen2-fl2009",
-    "c30-gen1",
-    "c30-gen1-fl2009",
-    "xc70-gen1",
-    "v40-cc-gen1",
-    "v40-cc-gen1-fl2016",
-    "v60-cc-gen1",
-    "v60-cc-gen2",
-    "s60-cc-gen1",
-    "v90-cc-gen1",
-    "v90-cc-gen1-fl2020",
-    "ex30-cc-gen1",
-    "ex60-cc-gen1",
-    "340-360-fl1982",
-    "340-360-fl1985",
-    "440-gen1",
-    "440-gen1-fl1994",
-    "v40-hatch-gen1",
-    "v40-hatch-gen1-fl2016",
-    "em90-gen1",
-    "venus-bilo-1933",
-    "philip-1952",
-    "vesc-1972",
-    "tundra-1979",
-    "lcp2000-1983",
-    "acc-2001",
-    "ycc-2004",
-    "3cc-2005",
-    "c30-concept-2006",
-    "xc60-concept-2007",
-    "s60-concept-2009",
-    "concept-you-2011",
-    "concept-coupe-2013",
-    "concept-xc-coupe-2014",
-    "concept-estate-2014"
+    "gtz-3000-1970",
+    "vscc-1978",
+    "vcc-concept-1980",
+    "ecc-1992",
+    "recharge-concept-2007",
+    "concept-40-2-2016",
+    "concept-360c-2018"
   ],
   "images": {
     "ov4-pv4-gen1": {
@@ -163,6 +70,22 @@
       "framingMode": "studio-extended",
       "withinTargetSize": true
     },
+    "pv650-gen1-fl1933": {
+      "source": "assets/unified_raw/pv650-gen1-fl1933.png",
+      "path": "assets/dist_images/pv650-gen1-fl1933.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 26400,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
     "pv650-gen1-fl1935": {
       "source": "assets/unified_raw/pv650-gen1-fl1935.jpg",
       "path": "assets/dist_images/pv650-gen1-fl1935.webp",
@@ -174,6 +97,38 @@
       "width": 640,
       "height": 400,
       "bytes": 19612,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "tr670-gen1": {
+      "source": "assets/unified_raw/tr670-gen1.png",
+      "path": "assets/dist_images/tr670-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 24588,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "tr700-gen1": {
+      "source": "assets/unified_raw/tr700-gen1.png",
+      "path": "assets/dist_images/tr700-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 24544,
       "quality": 84,
       "method": 6,
       "framingMode": "studio-fit",
@@ -212,20 +167,36 @@
       "withinTargetSize": true
     },
     "pv51-gen1-fl1938": {
-      "source": "assets/references/pv51-gen1-fl1938.jpg",
+      "source": "assets/unified_raw/pv51-gen1-fl1938.png",
       "path": "assets/dist_images/pv51-gen1-fl1938.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        800,
-        489
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 52928,
+      "bytes": 17310,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "pv800-gen1": {
+      "source": "assets/unified_raw/pv800-gen1.png",
+      "path": "assets/dist_images/pv800-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 25762,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "pv800-gen1-fl1950": {
       "source": "assets/unified_raw/pv800-gen1-fl1950.jpg",
@@ -372,36 +343,36 @@
       "withinTargetSize": true
     },
     "240-260-sedan-gen1": {
-      "source": "assets/references/240-260-sedan-gen1.jpg",
+      "source": "assets/unified_raw/240-260-sedan-gen1.png",
       "path": "assets/dist_images/240-260-sedan-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1024,
-        685
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 36528,
+      "bytes": 20692,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "240-260-sedan-gen1-fl1981": {
-      "source": "assets/references/240-260-sedan-gen1-fl1981.jpg",
+      "source": "assets/unified_raw/240-260-sedan-gen1-fl1981.png",
       "path": "assets/dist_images/240-260-sedan-gen1-fl1981.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1225,
-        617
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 48782,
+      "bytes": 18784,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "240-260-sedan-gen1-fl1986": {
       "source": "assets/unified_raw/240-260-sedan-gen1-fl1986.jpg",
@@ -436,20 +407,20 @@
       "withinTargetSize": true
     },
     "740-760-sedan-gen1": {
-      "source": "assets/references/740-760-sedan-gen1.jpg",
+      "source": "assets/unified_raw/740-760-sedan-gen1.png",
       "path": "assets/dist_images/740-760-sedan-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        719
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 52382,
+      "bytes": 23264,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "740-760-sedan-gen1-fl1987": {
       "source": "assets/unified_raw/740-760-sedan-gen1-fl1987.jpg",
@@ -468,20 +439,20 @@
       "withinTargetSize": true
     },
     "340-360-sedan-gen1": {
-      "source": "assets/references/340-360-sedan-gen1.jpg",
+      "source": "assets/unified_raw/340-360-sedan-gen1.png",
       "path": "assets/dist_images/340-360-sedan-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 55054,
+      "bytes": 20754,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "340-360-sedan-gen1-fl1985": {
       "source": "assets/unified_raw/340-360-sedan-gen1-fl1985.jpg",
@@ -494,6 +465,38 @@
       "width": 640,
       "height": 400,
       "bytes": 15788,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "460-gen1": {
+      "source": "assets/unified_raw/460-gen1.png",
+      "path": "assets/dist_images/460-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 14430,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": false
+    },
+    "460-gen1-fl1994": {
+      "source": "assets/unified_raw/460-gen1-fl1994.png",
+      "path": "assets/dist_images/460-gen1-fl1994.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16250,
       "quality": 84,
       "method": 6,
       "framingMode": "studio-fit",
@@ -563,20 +566,36 @@
       "framingMode": "studio-fit",
       "withinTargetSize": true
     },
-    "s40-gen1-fl2000": {
-      "source": "assets/unified_raw/s40-gen1-fl2000.jpg",
-      "path": "assets/dist_images/s40-gen1-fl2000.webp",
+    "s40-gen1": {
+      "source": "assets/unified_raw/s40-gen1.png",
+      "path": "assets/dist_images/s40-gen1.webp",
       "tier": "unified_studio_45",
       "sourceDimensions": [
-        1344,
-        756
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17350,
+      "bytes": 17592,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "s40-gen1-fl2000": {
+      "source": "assets/unified_raw/s40-gen1-fl2000.png",
+      "path": "assets/dist_images/s40-gen1-fl2000.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 17688,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "s40-gen2": {
@@ -691,20 +710,36 @@
       "framingMode": "studio-fit",
       "withinTargetSize": true
     },
-    "s80-gen1-fl2003": {
-      "source": "assets/unified_raw/s80-gen1-fl2003.jpg",
-      "path": "assets/dist_images/s80-gen1-fl2003.webp",
+    "s80-gen1": {
+      "source": "assets/unified_raw/s80-gen1.png",
+      "path": "assets/dist_images/s80-gen1.webp",
       "tier": "unified_studio_45",
       "sourceDimensions": [
-        1344,
-        756
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 17782,
+      "bytes": 17764,
       "quality": 84,
       "method": 6,
-      "framingMode": "studio-extended",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "s80-gen1-fl2003": {
+      "source": "assets/unified_raw/s80-gen1-fl2003.png",
+      "path": "assets/dist_images/s80-gen1-fl2003.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 18678,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "s80-gen2": {
@@ -852,84 +887,84 @@
       "withinTargetSize": true
     },
     "duett-gen1-fl1960": {
-      "source": "assets/references/duett-gen1-fl1960.jpg",
+      "source": "assets/unified_raw/duett-gen1-fl1960.png",
       "path": "assets/dist_images/duett-gen1-fl1960.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        837
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 52748,
+      "bytes": 19652,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "amazon-estate-gen1": {
-      "source": "assets/references/amazon-estate-gen1.jpg",
+      "source": "assets/unified_raw/amazon-estate-gen1.png",
       "path": "assets/dist_images/amazon-estate-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        739
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 50344,
+      "bytes": 24722,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "145-estate-gen1": {
-      "source": "assets/references/145-estate-gen1.jpg",
+      "source": "assets/unified_raw/145-estate-gen1.png",
       "path": "assets/dist_images/145-estate-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 59420,
+      "bytes": 26940,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "145-estate-gen1-fl1973": {
-      "source": "assets/references/145-estate-gen1-fl1973.jpg",
+      "source": "assets/unified_raw/145-estate-gen1-fl1973.png",
       "path": "assets/dist_images/145-estate-gen1-fl1973.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 53448,
+      "bytes": 23506,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "240-260-estate-gen1": {
-      "source": "assets/references/240-260-estate-gen1.jpg",
+      "source": "assets/unified_raw/240-260-estate-gen1.png",
       "path": "assets/dist_images/240-260-estate-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 55906,
+      "bytes": 17956,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "240-260-estate-gen1-fl1981": {
       "source": "assets/unified_raw/240-260-estate-gen1-fl1981.jpg",
@@ -948,20 +983,20 @@
       "withinTargetSize": true
     },
     "240-260-estate-gen1-fl1986": {
-      "source": "assets/references/240-260-estate-gen1-fl1986.jpg",
+      "source": "assets/unified_raw/240-260-estate-gen1-fl1986.png",
       "path": "assets/dist_images/240-260-estate-gen1-fl1986.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        602
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 53418,
+      "bytes": 18108,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "66-estate-gen1": {
       "source": "assets/unified_raw/66-estate-gen1.jpg",
@@ -996,36 +1031,36 @@
       "withinTargetSize": true
     },
     "740-760-estate-gen1-fl1987": {
-      "source": "assets/references/740-760-estate-gen1-fl1987.jpg",
+      "source": "assets/unified_raw/740-760-estate-gen1-fl1987.png",
       "path": "assets/dist_images/740-760-estate-gen1-fl1987.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        720
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 62062,
+      "bytes": 20268,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "940-960-estate-gen1": {
-      "source": "assets/references/940-960-estate-gen1.jpg",
+      "source": "assets/unified_raw/940-960-estate-gen1.png",
       "path": "assets/dist_images/940-960-estate-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        1707
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 71350,
+      "bytes": 19194,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "940-960-estate-gen1-fl1994": {
       "source": "assets/unified_raw/940-960-estate-gen1-fl1994.jpg",
@@ -1044,20 +1079,20 @@
       "withinTargetSize": true
     },
     "850-estate-gen1": {
-      "source": "assets/references/850-estate-gen1.jpg",
+      "source": "assets/unified_raw/850-estate-gen1.png",
       "path": "assets/dist_images/850-estate-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1024,
-        768
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 53572,
+      "bytes": 18102,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "850-estate-gen1-fl1994": {
       "source": "assets/unified_raw/850-estate-gen1-fl1994.jpg",
@@ -1070,6 +1105,54 @@
       "width": 640,
       "height": 400,
       "bytes": 18004,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "v40-estate-gen1": {
+      "source": "assets/unified_raw/v40-estate-gen1.png",
+      "path": "assets/dist_images/v40-estate-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 18318,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "v40-estate-gen1-fl2000": {
+      "source": "assets/unified_raw/v40-estate-gen1-fl2000.png",
+      "path": "assets/dist_images/v40-estate-gen1-fl2000.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19294,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "v70-gen1": {
+      "source": "assets/unified_raw/v70-gen1.png",
+      "path": "assets/dist_images/v70-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16108,
       "quality": 84,
       "method": 6,
       "framingMode": "studio-fit",
@@ -1092,20 +1175,20 @@
       "withinTargetSize": true
     },
     "v70-gen2-fl2004": {
-      "source": "assets/references/v70-gen2-fl2004.jpg",
+      "source": "assets/unified_raw/v70-gen2-fl2004.png",
       "path": "assets/dist_images/v70-gen2-fl2004.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        695
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 66080,
+      "bytes": 21696,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v70-gen3": {
       "source": "assets/unified_raw/v70-gen3.jpg",
@@ -1267,6 +1350,22 @@
       "framingMode": "studio-fit",
       "withinTargetSize": true
     },
+    "tpv-gen1": {
+      "source": "assets/unified_raw/tpv-gen1.png",
+      "path": "assets/dist_images/tpv-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19392,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
     "tp21-gen1": {
       "source": "assets/unified_raw/tp21-gen1.jpg",
       "path": "assets/dist_images/tp21-gen1.webp",
@@ -1284,36 +1383,36 @@
       "withinTargetSize": true
     },
     "l3314-gen1": {
-      "source": "assets/references/l3314-gen1.jpg",
+      "source": "assets/unified_raw/l3314-gen1.png",
       "path": "assets/dist_images/l3314-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        853
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 61364,
+      "bytes": 24220,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c303-gen1": {
-      "source": "assets/references/c303-gen1.jpg",
+      "source": "assets/unified_raw/c303-gen1.png",
       "path": "assets/dist_images/c303-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 85800,
+      "bytes": 16828,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c202-gen1": {
       "source": "assets/unified_raw/c202-gen1.jpg",
@@ -1332,20 +1431,36 @@
       "withinTargetSize": true
     },
     "xc90-gen1": {
-      "source": "assets/references/xc90-gen1.jpg",
+      "source": "assets/unified_raw/xc90-gen1.png",
       "path": "assets/dist_images/xc90-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        827
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 39398,
+      "bytes": 17758,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "xc90-gen1-fl2006": {
+      "source": "assets/unified_raw/xc90-gen1-fl2006.png",
+      "path": "assets/dist_images/xc90-gen1-fl2006.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19392,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc90-gen2": {
       "source": "assets/unified_raw/xc90-gen2.jpg",
@@ -1380,20 +1495,20 @@
       "withinTargetSize": true
     },
     "xc90-gen2-fl2025": {
-      "source": "assets/references/xc90-gen2-fl2025.jpg",
+      "source": "assets/unified_raw/xc90-gen2-fl2025.png",
       "path": "assets/dist_images/xc90-gen2-fl2025.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        880
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 48568,
+      "bytes": 20656,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc60-gen1": {
       "source": "assets/unified_raw/xc60-gen1.jpg",
@@ -1492,20 +1607,20 @@
       "withinTargetSize": true
     },
     "xc40-gen1": {
-      "source": "assets/references/xc40-gen1.jpg",
+      "source": "assets/unified_raw/xc40-gen1.png",
       "path": "assets/dist_images/xc40-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        751
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 42710,
+      "bytes": 17798,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc40-gen1-fl2022": {
       "source": "assets/unified_raw/xc40-gen1-fl2022.jpg",
@@ -1524,52 +1639,52 @@
       "withinTargetSize": true
     },
     "xc40-gen1-fl2026": {
-      "source": "assets/references/xc40-gen1-fl2026.jpg",
+      "source": "assets/unified_raw/xc40-gen1-fl2026.png",
       "path": "assets/dist_images/xc40-gen1-fl2026.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 72514,
+      "bytes": 21240,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c40-gen1": {
-      "source": "assets/references/c40-gen1.jpg",
+      "source": "assets/unified_raw/c40-gen1.png",
       "path": "assets/dist_images/c40-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        853
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 69078,
+      "bytes": 15092,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c40-gen1-fl2026": {
-      "source": "assets/references/c40-gen1-fl2026.jpg",
+      "source": "assets/unified_raw/c40-gen1-fl2026.png",
       "path": "assets/dist_images/c40-gen1-fl2026.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        914
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 58726,
+      "bytes": 18572,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "ex30-gen1": {
       "source": "assets/unified_raw/ex30-gen1.jpg",
@@ -1588,20 +1703,20 @@
       "withinTargetSize": true
     },
     "ex90-gen1": {
-      "source": "assets/references/ex90-gen1.jpg",
+      "source": "assets/unified_raw/ex90-gen1.png",
       "path": "assets/dist_images/ex90-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        778
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 67828,
+      "bytes": 18300,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc70-suv-gen1": {
       "source": "assets/unified_raw/xc70-suv-gen1.jpg",
@@ -1668,20 +1783,20 @@
       "withinTargetSize": true
     },
     "p1800-fl1969": {
-      "source": "assets/references/p1800-fl1969.jpg",
+      "source": "assets/unified_raw/p1800-fl1969.png",
       "path": "assets/dist_images/p1800-fl1969.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        853
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 61592,
+      "bytes": 20936,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "1800es-gen1": {
       "source": "assets/unified_raw/1800es-gen1.jpg",
@@ -1699,724 +1814,1108 @@
       "framingMode": "studio-extended",
       "withinTargetSize": true
     },
-    "780-gen1": {
-      "source": "assets/references/780-gen1.jpg",
-      "path": "assets/dist_images/780-gen1.webp",
-      "tier": "reference_temp",
+    "262c-gen1": {
+      "source": "assets/unified_raw/262c-gen1.png",
+      "path": "assets/dist_images/262c-gen1.webp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        640,
-        480
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 66450,
+      "bytes": 15002,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "780-gen1": {
+      "source": "assets/unified_raw/780-gen1.png",
+      "path": "assets/dist_images/780-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 20512,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "480-gen1": {
-      "source": "assets/references/480-gen1.jpg",
+      "source": "assets/unified_raw/480-gen1.png",
       "path": "assets/dist_images/480-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 49000,
+      "bytes": 15942,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c70-gen1": {
-      "source": "assets/references/c70-gen1.jpg",
+      "source": "assets/unified_raw/c70-gen1.png",
       "path": "assets/dist_images/c70-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        650
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 73412,
+      "bytes": 21680,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c70-gen2": {
-      "source": "assets/references/c70-gen2.jpg",
+      "source": "assets/unified_raw/c70-gen2.png",
       "path": "assets/dist_images/c70-gen2.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        763
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 35712,
+      "bytes": 14702,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
       "withinTargetSize": false
     },
     "c70-gen2-fl2009": {
-      "source": "assets/references/c70-gen2-fl2009.jpg",
+      "source": "assets/unified_raw/c70-gen2-fl2009.png",
       "path": "assets/dist_images/c70-gen2-fl2009.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        635
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 40302,
+      "bytes": 22154,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c30-gen1": {
-      "source": "assets/references/c30-gen1.jpg",
+      "source": "assets/unified_raw/c30-gen1.png",
       "path": "assets/dist_images/c30-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        676
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 46438,
+      "bytes": 18732,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c30-gen1-fl2009": {
-      "source": "assets/references/c30-gen1-fl2009.jpg",
+      "source": "assets/unified_raw/c30-gen1-fl2009.png",
       "path": "assets/dist_images/c30-gen1-fl2009.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        803
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 50080,
+      "bytes": 17706,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc70-gen1": {
-      "source": "assets/references/xc70-gen1.jpg",
+      "source": "assets/unified_raw/xc70-gen1.png",
       "path": "assets/dist_images/xc70-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        810
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 36178,
+      "bytes": 21332,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "xc70-gen2": {
+      "source": "assets/unified_raw/xc70-gen2.png",
+      "path": "assets/dist_images/xc70-gen2.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 15276,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc70-gen3": {
-      "source": "assets/references/xc70-gen3.jpg",
+      "source": "assets/unified_raw/xc70-gen3.png",
       "path": "assets/dist_images/xc70-gen3.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        947
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 33408,
+      "bytes": 18026,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "xc70-gen3-fl2013": {
-      "source": "assets/references/xc70-gen3-fl2013.jpg",
+      "source": "assets/unified_raw/xc70-gen3-fl2013.png",
       "path": "assets/dist_images/xc70-gen3-fl2013.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        947
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 33408,
+      "bytes": 19592,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "v40-cc-gen1": {
-      "source": "assets/references/v40-cc-gen1.jpg",
+      "source": "assets/unified_raw/v40-cc-gen1.png",
       "path": "assets/dist_images/v40-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        875
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 37394,
+      "bytes": 23616,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v40-cc-gen1-fl2016": {
-      "source": "assets/references/v40-cc-gen1-fl2016.jpg",
+      "source": "assets/unified_raw/v40-cc-gen1-fl2016.png",
       "path": "assets/dist_images/v40-cc-gen1-fl2016.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        705
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 58446,
+      "bytes": 24808,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v60-cc-gen1": {
-      "source": "assets/references/v60-cc-gen1.jpg",
+      "source": "assets/unified_raw/v60-cc-gen1.png",
       "path": "assets/dist_images/v60-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        697
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 43242,
+      "bytes": 21534,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v60-cc-gen2": {
-      "source": "assets/references/v60-cc-gen2.jpg",
+      "source": "assets/unified_raw/v60-cc-gen2.png",
       "path": "assets/dist_images/v60-cc-gen2.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        786
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 46222,
+      "bytes": 18526,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "s60-cc-gen1": {
-      "source": "assets/references/s60-cc-gen1.jpg",
+      "source": "assets/unified_raw/s60-cc-gen1.png",
       "path": "assets/dist_images/s60-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        786
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 53720,
+      "bytes": 23822,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v90-cc-gen1": {
-      "source": "assets/references/v90-cc-gen1.jpg",
+      "source": "assets/unified_raw/v90-cc-gen1.png",
       "path": "assets/dist_images/v90-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        650
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 56224,
+      "bytes": 19534,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v90-cc-gen1-fl2020": {
-      "source": "assets/references/v90-cc-gen1-fl2020.jpg",
+      "source": "assets/unified_raw/v90-cc-gen1-fl2020.png",
       "path": "assets/dist_images/v90-cc-gen1-fl2020.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 50216,
+      "bytes": 21632,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "ex30-cc-gen1": {
-      "source": "assets/references/ex30-cc-gen1.jpg",
+      "source": "assets/unified_raw/ex30-cc-gen1.png",
       "path": "assets/dist_images/ex30-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 50488,
+      "bytes": 21912,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "ex60-cc-gen1": {
-      "source": "assets/references/ex60-cc-gen1.jpg",
+      "source": "assets/unified_raw/ex60-cc-gen1.png",
       "path": "assets/dist_images/ex60-cc-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        856
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 57650,
+      "bytes": 17116,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "343-345-gen1": {
+      "source": "assets/unified_raw/343-345-gen1.png",
+      "path": "assets/dist_images/343-345-gen1.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 21444,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "340-360-fl1982": {
-      "source": "assets/references/340-360-fl1982.jpg",
+      "source": "assets/unified_raw/340-360-fl1982.png",
       "path": "assets/dist_images/340-360-fl1982.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        720
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 74106,
+      "bytes": 18202,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "340-360-fl1985": {
-      "source": "assets/references/340-360-fl1985.jpg",
+      "source": "assets/unified_raw/340-360-fl1985.png",
       "path": "assets/dist_images/340-360-fl1985.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        784
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 81986,
+      "bytes": 19664,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "440-gen1": {
-      "source": "assets/references/440-gen1.jpg",
+      "source": "assets/unified_raw/440-gen1.png",
       "path": "assets/dist_images/440-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        886
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 60168,
+      "bytes": 24092,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "440-gen1-fl1994": {
-      "source": "assets/references/440-gen1-fl1994.jpg",
+      "source": "assets/unified_raw/440-gen1-fl1994.png",
       "path": "assets/dist_images/440-gen1-fl1994.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 81802,
+      "bytes": 19814,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v40-hatch-gen1": {
-      "source": "assets/references/v40-hatch-gen1.jpg",
+      "source": "assets/unified_raw/v40-hatch-gen1.png",
       "path": "assets/dist_images/v40-hatch-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        637
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 36598,
+      "bytes": 22512,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "v40-hatch-gen1-fl2016": {
-      "source": "assets/references/v40-hatch-gen1-fl2016.jpg",
+      "source": "assets/unified_raw/v40-hatch-gen1-fl2016.png",
       "path": "assets/dist_images/v40-hatch-gen1-fl2016.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 82034,
+      "bytes": 16238,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "em90-gen1": {
-      "source": "assets/references/em90-gen1.jpg",
+      "source": "assets/unified_raw/em90-gen1.png",
       "path": "assets/dist_images/em90-gen1.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        764
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 82196,
+      "bytes": 20340,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "venus-bilo-1933": {
-      "source": "assets/references/venus-bilo-1933.jpg",
+      "source": "assets/unified_raw/venus-bilo-1933.png",
       "path": "assets/dist_images/venus-bilo-1933.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        944
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 103552,
+      "bytes": 15560,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "philip-1952": {
-      "source": "assets/references/philip-1952.jpg",
+      "source": "assets/unified_raw/philip-1952.png",
       "path": "assets/dist_images/philip-1952.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        897
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 46326,
+      "bytes": 22072,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "elisabeth-i-1953": {
+      "source": "assets/unified_raw/elisabeth-i-1953.png",
+      "path": "assets/dist_images/elisabeth-i-1953.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16380,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "1800es-rocket-1968": {
+      "source": "assets/unified_raw/1800es-rocket-1968.png",
+      "path": "assets/dist_images/1800es-rocket-1968.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16362,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "gtz-2000-1969": {
+      "source": "assets/unified_raw/gtz-2000-1969.png",
+      "path": "assets/dist_images/gtz-2000-1969.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 15724,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "gtz-3000-1970": {
-      "source": "assets/references/gtz-3000-1970.jpg",
+      "source": "assets/unified_raw/gtz-3000-1970.png",
       "path": "assets/dist_images/gtz-3000-1970.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1000,
-        750
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 29194,
+      "bytes": 14296,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": false
+    },
+    "1800-esc-viking-1971": {
+      "source": "assets/unified_raw/1800-esc-viking-1971.png",
+      "path": "assets/dist_images/1800-esc-viking-1971.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16962,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "vesc-1972": {
-      "source": "assets/references/vesc-1972.jpg",
+      "source": "assets/unified_raw/vesc-1972.png",
       "path": "assets/dist_images/vesc-1972.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        920
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 49734,
+      "bytes": 23226,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "ec-electric-1976": {
+      "source": "assets/unified_raw/ec-electric-1976.png",
+      "path": "assets/dist_images/ec-electric-1976.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 20750,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-extended",
+      "withinTargetSize": true
+    },
+    "experimental-taxi-1977": {
+      "source": "assets/unified_raw/experimental-taxi-1977.png",
+      "path": "assets/dist_images/experimental-taxi-1977.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 21370,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "vscc-1978": {
+      "source": "assets/unified_raw/vscc-1978.png",
+      "path": "assets/dist_images/vscc-1978.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 14604,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": false
     },
     "tundra-1979": {
-      "source": "assets/references/tundra-1979.jpg",
+      "source": "assets/unified_raw/tundra-1979.png",
       "path": "assets/dist_images/tundra-1979.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        853
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 43388,
+      "bytes": 19890,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "vcc-concept-1980": {
+      "source": "assets/unified_raw/vcc-concept-1980.png",
+      "path": "assets/dist_images/vcc-concept-1980.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 13774,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": false
     },
     "lcp2000-1983": {
-      "source": "assets/references/lcp2000-1983.jpg",
+      "source": "assets/unified_raw/lcp2000-1983.png",
       "path": "assets/dist_images/lcp2000-1983.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 74946,
+      "bytes": 20630,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "ecc-1992": {
-      "source": "assets/references/ecc-1992.jpg",
+      "source": "assets/unified_raw/ecc-1992.png",
       "path": "assets/dist_images/ecc-1992.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        886
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 30732,
+      "bytes": 14214,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": false
+    },
+    "pcc-2000": {
+      "source": "assets/unified_raw/pcc-2000.png",
+      "path": "assets/dist_images/pcc-2000.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 15704,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "pcc-pcc2-2001": {
+      "source": "assets/unified_raw/pcc-pcc2-2001.png",
+      "path": "assets/dist_images/pcc-pcc2-2001.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 17388,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "scc-2001": {
-      "source": "assets/references/scc-2001.jpg",
+      "source": "assets/unified_raw/scc-2001.png",
       "path": "assets/dist_images/scc-2001.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 30168,
+      "bytes": 21472,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     },
     "acc-2001": {
-      "source": "assets/references/acc-2001.jpg",
+      "source": "assets/unified_raw/acc-2001.png",
       "path": "assets/dist_images/acc-2001.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 57594,
+      "bytes": 19104,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "acc-acc2-2002": {
+      "source": "assets/unified_raw/acc-acc2-2002.png",
+      "path": "assets/dist_images/acc-acc2-2002.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 15858,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "vcc-versatility-2003": {
+      "source": "assets/unified_raw/vcc-versatility-2003.png",
+      "path": "assets/dist_images/vcc-versatility-2003.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19700,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "ycc-2004": {
-      "source": "assets/references/ycc-2004.jpg",
+      "source": "assets/unified_raw/ycc-2004.png",
       "path": "assets/dist_images/ycc-2004.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        973
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 36502,
+      "bytes": 16630,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "tandem-2004": {
+      "source": "assets/unified_raw/tandem-2004.png",
+      "path": "assets/dist_images/tandem-2004.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 16154,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "3cc-2005": {
-      "source": "assets/references/3cc-2005.jpg",
+      "source": "assets/unified_raw/3cc-2005.png",
       "path": "assets/dist_images/3cc-2005.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 38934,
+      "bytes": 15876,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "t6-roadster-2005": {
+      "source": "assets/unified_raw/t6-roadster-2005.png",
+      "path": "assets/dist_images/t6-roadster-2005.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19878,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "c30-concept-2006": {
-      "source": "assets/references/c30-concept-2006.jpg",
+      "source": "assets/unified_raw/c30-concept-2006.png",
       "path": "assets/dist_images/c30-concept-2006.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 35020,
+      "bytes": 18752,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "xc60-concept-2007": {
-      "source": "assets/references/xc60-concept-2007.jpg",
+      "source": "assets/unified_raw/xc60-concept-2007.png",
       "path": "assets/dist_images/xc60-concept-2007.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        851
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 51436,
+      "bytes": 24240,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "recharge-concept-2007": {
+      "source": "assets/unified_raw/recharge-concept-2007.png",
+      "path": "assets/dist_images/recharge-concept-2007.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 13560,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": false
     },
     "s60-concept-2009": {
-      "source": "assets/references/s60-concept-2009.jpg",
+      "source": "assets/unified_raw/s60-concept-2009.png",
       "path": "assets/dist_images/s60-concept-2009.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 41214,
+      "bytes": 20272,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "air-motion-2010": {
+      "source": "assets/unified_raw/air-motion-2010.png",
+      "path": "assets/dist_images/air-motion-2010.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 15888,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "concept-universe-2011": {
+      "source": "assets/unified_raw/concept-universe-2011.png",
+      "path": "assets/dist_images/concept-universe-2011.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 17090,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "concept-you-2011": {
-      "source": "assets/references/concept-you-2011.jpg",
+      "source": "assets/unified_raw/concept-you-2011.png",
       "path": "assets/dist_images/concept-you-2011.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        834
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 39694,
+      "bytes": 16646,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "concept-coupe-2013": {
-      "source": "assets/references/concept-coupe-2013.jpg",
+      "source": "assets/unified_raw/concept-coupe-2013.png",
       "path": "assets/dist_images/concept-coupe-2013.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        865
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 38932,
+      "bytes": 20374,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "concept-xc-coupe-2014": {
-      "source": "assets/references/concept-xc-coupe-2014.jpg",
+      "source": "assets/unified_raw/concept-xc-coupe-2014.png",
       "path": "assets/dist_images/concept-xc-coupe-2014.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 45170,
+      "bytes": 21132,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
-      "withinTargetSize": false
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
     },
     "concept-estate-2014": {
-      "source": "assets/references/concept-estate-2014.jpg",
+      "source": "assets/unified_raw/concept-estate-2014.png",
       "path": "assets/dist_images/concept-estate-2014.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        852
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 51622,
+      "bytes": 20282,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "concept-26-2015": {
+      "source": "assets/unified_raw/concept-26-2015.png",
+      "path": "assets/dist_images/concept-26-2015.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 19442,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "concept-40-1-2016": {
+      "source": "assets/unified_raw/concept-40-1-2016.png",
+      "path": "assets/dist_images/concept-40-1-2016.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 17258,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": true
+    },
+    "concept-40-2-2016": {
+      "source": "assets/unified_raw/concept-40-2-2016.png",
+      "path": "assets/dist_images/concept-40-2-2016.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 13016,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
+      "withinTargetSize": false
+    },
+    "concept-360c-2018": {
+      "source": "assets/unified_raw/concept-360c-2018.png",
+      "path": "assets/dist_images/concept-360c-2018.webp",
+      "tier": "unified_studio_45",
+      "sourceDimensions": [
+        1536,
+        1024
+      ],
+      "width": 640,
+      "height": 400,
+      "bytes": 14878,
+      "quality": 84,
+      "method": 6,
+      "framingMode": "studio-fit",
       "withinTargetSize": false
     },
     "concept-recharge-2021": {
-      "source": "assets/references/concept-recharge-2021.jpg",
+      "source": "assets/unified_raw/concept-recharge-2021.png",
       "path": "assets/dist_images/concept-recharge-2021.webp",
-      "tier": "reference_temp",
+      "tier": "unified_studio_45",
       "sourceDimensions": [
-        1280,
-        960
+        1536,
+        1024
       ],
       "width": 640,
       "height": 400,
-      "bytes": 31402,
+      "bytes": 15200,
       "quality": 84,
       "method": 6,
-      "framingMode": "reference-fit",
+      "framingMode": "studio-fit",
       "withinTargetSize": true
     }
   },
